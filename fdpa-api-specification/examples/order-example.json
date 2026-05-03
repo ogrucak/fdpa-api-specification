@@ -1,0 +1,13 @@
+{
+  "id": "o1",
+  "userId": "u1",
+  "restaurantId": "r1",
+  "items": [
+    {
+      "menuItemId": "m1",
+      "quantity": 2
+    }
+  ],
+  "status": "cooking",
+  "totalPrice": 350
+}

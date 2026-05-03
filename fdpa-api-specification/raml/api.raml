@@ -1,0 +1,25 @@
+#%RAML 1.0
+title: Food Delivery API
+version: v1
+baseUri: https://api.food.com/v1
+mediaType: application/json
+
+uses:
+  dt: dataTypes
+  sec: securitySchemes
+  tr: traits
+
+securedBy: [sec.oauth2]
+
+/users:
+  get:
+  post:
+
+/restaurants:
+  get:
+  post:
+
+/orders:
+  get:
+  post:
+  patch:
